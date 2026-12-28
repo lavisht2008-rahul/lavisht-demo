@@ -1,2 +1,3 @@
 # lavisht-demo
-this is my first git Repository
+This is My First Git Repository
+Author-lavisht
